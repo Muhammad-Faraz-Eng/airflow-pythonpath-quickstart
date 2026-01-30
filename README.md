@@ -11,6 +11,11 @@ This project demonstrates Airflow running in Docker with a simple layout that em
 
 See the compose file for exact settings: [docker-compose.yml](file:///d:/Data%20Engineering/Practice/Projects/_PYTHONPATH%20mechanics/docker/docker-compose.yml).
 
+## Architecture
+- Branded diagram with official-style icons:
+- ![Architecture Diagram](architecture.svg)
+- Editable source: [architecture.drawio](file:///d:/Data%20Engineering/Practice/Projects/_PYTHONPATH%20mechanics/architecture.drawio)
+
 ## Prerequisites
 - Docker Desktop with Compose v2
 - Windows PowerShell (commands below assume PowerShell)

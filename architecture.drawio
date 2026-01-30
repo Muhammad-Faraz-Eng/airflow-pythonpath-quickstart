@@ -1,100 +1,77 @@
-<mxfile>
-  <diagram name="Airflow PYTHONPATH Architecture">
-    <mxGraphModel dx="1100" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0">
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="29.3.6">
+  <diagram name="Airflow PYTHONPATH Architecture" id="0">
+    <mxGraphModel dx="1572" dy="1792" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
       <root>
-        <mxCell id="0"/>
-        <mxCell id="1" parent="0"/>
-
-        <mxCell id="host" value="Windows Host" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECEFF1;strokeColor=#90A4AE;fontSize=16;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="20" y="20" width="1060" height="800" as="geometry"/>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="host" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECEFF1;strokeColor=#90A4AE;fontSize=16;fontStyle=1;" value="Windows Host" vertex="1">
+          <mxGeometry height="800" width="1060" x="170" y="-150" as="geometry" />
         </mxCell>
-
-        <mxCell id="winlogo" style="shape=image;image=https://cdn.simpleicons.org/windows/0078D6;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1" parent="host">
-          <mxGeometry x="30" y="30" width="48" height="48" as="geometry"/>
+        <mxCell id="winlogo" parent="host" style="shape=image;image=https://cdn.simpleicons.org/windows/0078D6;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1">
+          <mxGeometry height="48" width="48" x="30" y="30" as="geometry" />
         </mxCell>
-
-        <mxCell id="browser" value="Web Browser" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#66BB6A;fontSize=13;" vertex="1" parent="host">
-          <mxGeometry x="90" y="30" width="160" height="48" as="geometry"/>
+        <mxCell id="browser" parent="host" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#66BB6A;fontSize=13;" value="Web Browser" vertex="1">
+          <mxGeometry height="48" width="160" x="90" y="30" as="geometry" />
         </mxCell>
-
-        <mxCell id="hdags" value="dags/" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFDE7;strokeColor=#FBC02D;fontSize=13;" vertex="1" parent="host">
-          <mxGeometry x="30" y="100" width="140" height="48" as="geometry"/>
+        <mxCell id="hdags" parent="host" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFDE7;strokeColor=#FBC02D;fontSize=13;" value="dags/" vertex="1">
+          <mxGeometry height="48" width="140" x="30" y="100" as="geometry" />
         </mxCell>
-
-        <mxCell id="happ" value="app/" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDE7F6;strokeColor=#7E57C2;fontSize=13;" vertex="1" parent="host">
-          <mxGeometry x="190" y="100" width="140" height="48" as="geometry"/>
+        <mxCell id="happ" parent="host" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDE7F6;strokeColor=#7E57C2;fontSize=13;" value="app/" vertex="1">
+          <mxGeometry height="48" width="140" x="190" y="100" as="geometry" />
         </mxCell>
-
-        <mxCell id="ctr" value="Docker: apache/airflow:2.9.3 (container: airflow)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#42A5F5;fontSize=15;fontStyle=1;" vertex="1" parent="host">
-          <mxGeometry x="30" y="180" width="1000" height="600" as="geometry"/>
+        <mxCell id="ctr" parent="host" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#42A5F5;fontSize=15;fontStyle=1;" value="Docker: apache/airflow:2.9.3 (container: airflow)" vertex="1">
+          <mxGeometry height="600" width="1000" x="30" y="180" as="geometry" />
         </mxCell>
-
-        <mxCell id="dockerlogo" style="shape=image;image=https://cdn.simpleicons.org/docker/2496ED;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1" parent="ctr">
-          <mxGeometry x="40" y="200" width="56" height="56" as="geometry"/>
+        <mxCell id="dockerlogo" parent="ctr" style="shape=image;image=https://cdn.simpleicons.org/docker/2496ED;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1">
+          <mxGeometry height="56" width="56" x="40" y="200" as="geometry" />
         </mxCell>
-
-        <mxCell id="ctr_note" value="Port mapping: 8080:8080" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5FE;strokeColor=#0288D1;fontSize=12;" vertex="1" parent="ctr">
-          <mxGeometry x="110" y="200" width="160" height="30" as="geometry"/>
+        <mxCell id="ctr_note" parent="ctr" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5FE;strokeColor=#0288D1;fontSize=12;" value="Port mapping: 8080:8080" vertex="1">
+          <mxGeometry height="30" width="160" x="110" y="200" as="geometry" />
         </mxCell>
-
-        <mxCell id="airflowlogo" style="shape=image;image=https://cdn.simpleicons.org/apacheairflow/007A88;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1" parent="ctr">
-          <mxGeometry x="40" y="270" width="56" height="56" as="geometry"/>
+        <mxCell id="airflowlogo" parent="ctr" style="shape=image;image=https://cdn.simpleicons.org/apacheairflow/007A88;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1">
+          <mxGeometry height="56" width="56" x="40" y="270" as="geometry" />
         </mxCell>
-
-        <mxCell id="airflow_label" value="Apache Airflow 2.9.3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F8E9;strokeColor=#7CB342;fontSize=12;" vertex="1" parent="ctr">
-          <mxGeometry x="110" y="270" width="180" height="30" as="geometry"/>
+        <mxCell id="airflow_label" parent="ctr" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F8E9;strokeColor=#7CB342;fontSize=12;" value="Apache Airflow 2.9.3" vertex="1">
+          <mxGeometry height="30" width="180" x="110" y="270" as="geometry" />
         </mxCell>
-
-        <mxCell id="web" value="Webserver (8080)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1E88E5;fontSize=13;" vertex="1" parent="ctr">
-          <mxGeometry x="60" y="340" width="210" height="60" as="geometry"/>
+        <mxCell id="web" parent="ctr" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1E88E5;fontSize=13;" value="Webserver (8080)" vertex="1">
+          <mxGeometry height="60" width="210" x="60" y="340" as="geometry" />
         </mxCell>
-
-        <mxCell id="sched" value="Scheduler" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1E88E5;fontSize=13;" vertex="1" parent="ctr">
-          <mxGeometry x="300" y="340" width="210" height="60" as="geometry"/>
+        <mxCell id="sched" parent="ctr" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1E88E5;fontSize=13;" value="Scheduler" vertex="1">
+          <mxGeometry height="60" width="210" x="300" y="340" as="geometry" />
         </mxCell>
-
-        <mxCell id="cdb" value="SQLite /opt/airflow/airflow.db" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#FB8C00;fontSize=12;" vertex="1" parent="ctr">
-          <mxGeometry x="560" y="340" width="220" height="80" as="geometry"/>
+        <mxCell id="cdb" parent="ctr" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#FB8C00;fontSize=12;" value="SQLite /opt/airflow/airflow.db" vertex="1">
+          <mxGeometry height="80" width="220" x="560" y="340" as="geometry" />
         </mxCell>
-
-        <mxCell id="db_logo" style="shape=image;image=https://cdn.simpleicons.org/sqlite/003B57;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1" parent="ctr">
-          <mxGeometry x="560" y="430" width="40" height="40" as="geometry"/>
+        <mxCell id="db_logo" parent="ctr" style="shape=image;image=https://cdn.simpleicons.org/sqlite/003B57;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1">
+          <mxGeometry height="40" width="40" x="560" y="430" as="geometry" />
         </mxCell>
-
-        <mxCell id="cdags" value="/opt/airflow/dags" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFDE7;strokeColor=#FBC02D;fontSize=12;" vertex="1" parent="ctr">
-          <mxGeometry x="60" y="460" width="210" height="50" as="geometry"/>
+        <mxCell id="cdags" parent="ctr" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFDE7;strokeColor=#FBC02D;fontSize=12;" value="/opt/airflow/dags" vertex="1">
+          <mxGeometry height="50" width="210" x="60" y="460" as="geometry" />
         </mxCell>
-
-        <mxCell id="capp" value="/opt/airflow/app" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDE7F6;strokeColor=#7E57C2;fontSize=12;" vertex="1" parent="ctr">
-          <mxGeometry x="300" y="460" width="210" height="50" as="geometry"/>
+        <mxCell id="capp" parent="ctr" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDE7F6;strokeColor=#7E57C2;fontSize=12;" value="/opt/airflow/app" vertex="1">
+          <mxGeometry height="50" width="210" x="300" y="460" as="geometry" />
         </mxCell>
-
-        <mxCell id="pyvar" value="PYTHONPATH=/opt/airflow" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEDC8;strokeColor=#689F38;fontSize=12;" vertex="1" parent="ctr">
-          <mxGeometry x="60" y="530" width="210" height="36" as="geometry"/>
+        <mxCell id="pyvar" parent="ctr" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEDC8;strokeColor=#689F38;fontSize=12;" value="PYTHONPATH=/opt/airflow" vertex="1">
+          <mxGeometry height="36" width="210" x="60" y="530" as="geometry" />
         </mxCell>
-
-        <mxCell id="adminpwd" value="/opt/airflow/standalone_admin_password.txt" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#FFA000;fontSize=12;" vertex="1" parent="ctr">
-          <mxGeometry x="300" y="530" width="290" height="36" as="geometry"/>
+        <mxCell id="adminpwd" parent="ctr" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#FFA000;fontSize=12;" value="/opt/airflow/standalone_admin_password.txt" vertex="1">
+          <mxGeometry height="36" width="290" x="300" y="530" as="geometry" />
         </mxCell>
-
-        <mxCell id="browser_to_web" value="http://localhost:8080" style="endArrow=block;html=1;strokeColor=#66BB6A;fontSize=12;edge=1;" edge="1" parent="host" source="browser" target="web">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="imports_edge" edge="1" parent="ctr" source="cdags" style="endArrow=block;html=1;strokeColor=#689F38;fontSize=12;edge=1;" target="capp" value="imports via PYTHONPATH">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-
-        <mxCell id="dags_mount" value="volume mount" style="endArrow=block;dashed=1;html=1;strokeColor=#FBC02D;fontSize=12;edge=1;" edge="1" parent="host" source="hdags" target="cdags">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="metadata_edge" edge="1" parent="ctr" source="cdags" style="endArrow=block;html=1;strokeColor=#FB8C00;fontSize=12;edge=1;" target="cdb" value="DAGs → metadata DB">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-
-        <mxCell id="app_mount" value="volume mount" style="endArrow=block;dashed=1;html=1;strokeColor=#7E57C2;fontSize=12;edge=1;" edge="1" parent="host" source="happ" target="capp">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="browser_to_web" edge="1" parent="host" source="browser" style="endArrow=block;html=1;strokeColor=#66BB6A;fontSize=12;edge=1;" target="web" value="http://localhost:8080">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-
-        <mxCell id="imports_edge" value="imports via PYTHONPATH" style="endArrow=block;html=1;strokeColor=#689F38;fontSize=12;edge=1;" edge="1" parent="ctr" source="cdags" target="capp">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="dags_mount" edge="1" parent="host" source="hdags" style="endArrow=block;dashed=1;html=1;strokeColor=#FBC02D;fontSize=12;edge=1;" target="cdags" value="volume mount">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-
-        <mxCell id="metadata_edge" value="DAGs → metadata DB" style="endArrow=block;html=1;strokeColor=#FB8C00;fontSize=12;edge=1;" edge="1" parent="ctr" source="cdags" target="cdb">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="app_mount" edge="1" parent="host" source="happ" style="endArrow=block;dashed=1;html=1;strokeColor=#7E57C2;fontSize=12;edge=1;" target="capp" value="volume mount">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
