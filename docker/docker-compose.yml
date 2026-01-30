@@ -1,0 +1,13 @@
+services:
+  airflow:
+    container_name: airflow
+    image: apache/airflow:2.9.3
+    ports:
+      - "8080:8080"
+    volumes:
+      - ../dags:/opt/airflow/dags
+      - ../app:/opt/airflow/app # To Avoid Parse Time Error
+    environment:
+      - AIRFLOW__CORE__Executor= LocalExecutor
+      - PYTHONPATH=/opt/airflow # To Avoid Parse Time Error
+    command: airflow standalone
